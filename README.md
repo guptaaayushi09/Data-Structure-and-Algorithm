@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0210-course-schedule-ii](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0210-course-schedule-ii) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0542-01-matrix](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0542-01-matrix) |
 | [0655-print-binary-tree](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0655-print-binary-tree) |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0742-closest-leaf-in-a-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0337-house-robber-iii](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0337-house-robber-iii) |
 | [0392-is-subsequence](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0392-is-subsequence) |
+| [0542-01-matrix](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0542-01-matrix) |
 | [0792-number-of-matching-subsequences](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0792-number-of-matching-subsequences) |
 | [0918-maximum-sum-circular-subarray](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0918-maximum-sum-circular-subarray) |
 | [2289-steps-to-make-array-non-decreasing](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/2289-steps-to-make-array-non-decreasing) |
@@ -205,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0300-longest-increasing-subsequence](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0528-random-pick-with-weight](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0528-random-pick-with-weight) |
+| [0542-01-matrix](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0542-01-matrix) |
 | [0735-asteroid-collision](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0735-asteroid-collision) |
 | [0792-number-of-matching-subsequences](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0792-number-of-matching-subsequences) |
 | [0918-maximum-sum-circular-subarray](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0918-maximum-sum-circular-subarray) |
@@ -355,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0221-maximal-square](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0221-maximal-square) |
+| [0542-01-matrix](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0994-rotting-oranges) |
 ## Graph Theory
 |  |
