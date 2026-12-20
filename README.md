@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0015-3sum](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0015-3sum) |
+| [0049-group-anagrams](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0049-group-anagrams) |
 | [0148-sort-list](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0148-sort-list) |
 | [0295-find-median-from-data-stream](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0295-find-median-from-data-stream) |
 | [0792-number-of-matching-subsequences](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0792-number-of-matching-subsequences) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0049-group-anagrams](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0049-group-anagrams) |
 | [0139-word-break](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0139-word-break) |
 | [0387-first-unique-character-in-a-string](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0387-first-unique-character-in-a-string) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0006-zigzag-conversion) |
+| [0049-group-anagrams](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0115-distinct-subsequences) |
 | [0139-word-break](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0139-word-break) |
@@ -192,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0040-combination-sum-ii](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/guptaaayushi09/Data-Structure-and-Algorithm/tree/master/0066-plus-one) |
